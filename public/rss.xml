@@ -5,15 +5,23 @@
     <link>https://reactbits.dev/get-started/changelog</link>
     <description>Keep up with the newest additions to React Bits.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://reactbits.dev/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Updated: Glass Surface</title>
       <link>https://reactbits.dev/components/glass-surface</link>
-      <guid isPermaLink="false">reactbits:Components/GlassSurface@2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">reactbits:Components/GlassSurface@2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
       <category>Components</category>
-      <description>Rebuilt from scratch. The glass now stretches when you press it, melts into nearby pieces and looks the same in every browser. Most settings have new names.</description>
+      <description>The glass looks and moves much closer to iOS, stays sharp while it moves, and runs faster in every browser.</description>
+    </item>
+    <item>
+      <title>New: Neon Text</title>
+      <link>https://reactbits.dev/text-animations/neon-text</link>
+      <guid isPermaLink="false">reactbits:TextAnimations/NeonText@added</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Text Animations</category>
+      <description>Any text as a realistic neon sign, with glowing glass tubes, flicker and an optional acrylic backing.</description>
     </item>
     <item>
       <title>New: Liquid Drag</title>
@@ -470,14 +478,6 @@
       <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
       <category>Micro</category>
       <description>Tooltips match the page theme and lean smoothly as you move between tools. Keyboard focus and Escape are supported.</description>
-    </item>
-    <item>
-      <title>Updated: Glass Surface</title>
-      <link>https://reactbits.dev/components/glass-surface</link>
-      <guid isPermaLink="false">reactbits:Components/GlassSurface@2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Components</category>
-      <description>Safari and Firefox now bend anything behind the glass, text and layouts included, and match Chrome.</description>
     </item>
     <item>
       <title>New: Heatwave</title>
